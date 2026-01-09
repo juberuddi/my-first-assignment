@@ -55,6 +55,11 @@
     margin-top: 40px;
 
 }
+.images {
+    background-color:burlywood;
+    border: none;
+
+}
 .card{
     background: white;
     padding: 30px 20px;
@@ -62,6 +67,7 @@
     box-shadow: 0 4px 10px rgba(red, green, blue, alpha);
     
 }
+
 
 ..main-illustration img{
     width: 100%;
@@ -112,6 +118,21 @@
     color: dimgrey;
     margin-bottom: 30px;
 }
+.cta-button {
+    background-color: green;
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+   
+}
+.cta-button :hover{
+    background-color: rgb(60, 130, 130);
+}
+
 
 
 
