@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background-color:white;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
