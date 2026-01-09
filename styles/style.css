@@ -30,6 +30,7 @@
     justify-content: center;
     align-items: center;
     color: white;
+    text-align: center;
 }
 .green-text{
     color:greenyellow;
@@ -56,8 +57,15 @@
 
 }
 .images {
+    display: flex;
+    justify-content: center;
     background-color:burlywood;
     border: none;
+    margin: 0 auto;
+    width: 60px;
+    height: 60px;
+    padding: 16px;
+    border-radius: 50%;
 
 }
 .card{
